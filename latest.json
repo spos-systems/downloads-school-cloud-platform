@@ -14,12 +14,6 @@
     "size_mb": 330.9,
     "changelogUrl": "https://github.com/spos-systems/downloads-school-cloud-platform/releases/tag/v0.1.0-alpha.6"
   },
-  "linux": {
-    "url": "https://github.com/spos-systems/downloads-school-cloud-platform/releases/download/v0.1.0-alpha.6/SchoolCloud-0.1.0.deb",
-    "sha256": "948e832514b2c4e3c28466413b0cd4141df5ac51d5fac23fbc18f354456e2db1",
-    "size_mb": 220.0,
-    "changelogUrl": "https://github.com/spos-systems/downloads-school-cloud-platform/releases/tag/v0.1.0-alpha.6"
-  },
   "appimage": {
     "url": "https://github.com/spos-systems/downloads-school-cloud-platform/releases/download/v0.1.0-alpha.6/SchoolCloud-0.1.0.AppImage",
     "sha256": "d22b563b97176e2c1b5a01da0f49593da4112404f0bbf87539292cbeb2628b32",
@@ -32,5 +26,11 @@
     "size_mb": 330.9,
     "changelogUrl": "https://github.com/spos-systems/downloads-school-cloud-platform/releases/tag/v0.1.0-alpha.6"
   },
-  "dependencies": {}
+  "dependencies": {},
+  "deb": {
+    "url": "https://github.com/spos-systems/downloads-school-cloud-platform/releases/download/v0.1.0-alpha.6/SchoolCloud-0.1.0.deb",
+    "sha256": "948e832514b2c4e3c28466413b0cd4141df5ac51d5fac23fbc18f354456e2db1",
+    "size_mb": 220.0,
+    "changelogUrl": "https://github.com/spos-systems/downloads-school-cloud-platform/releases/tag/v0.1.0-alpha.6"
+  }
 }
