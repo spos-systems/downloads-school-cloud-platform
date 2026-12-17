@@ -1,36 +1,50 @@
 {
-  "latest_version": "0.1.0-alpha.6",
+  "latest_version": "0.1.0",
   "min_supported_version": "0.1.0",
-  "changelog": "## ما الجديد لكم ببساطة\n\nالإصدار alpha.6 يجمع كل نتائج مراجعة أمنية معمقة:\n\n- عزل بيانات كل مدرسة داخل السحابية أُحكم سدّه نهائياً (لا يمكن لمدرسة الوصول لبيانات مدرسة أخرى مهما كانت صلاحية المستخدم).\n- الجلسات صارت تُتحقق حياً في كل طلب — حظر أو خروج المستخدم يسري فوراً على كل الأجهزة.\n- تجميد الاشتراك عند انتهاء فترة السماح صار مفروضاً على كل مسارات العمل، وحدود الخطة (عدد الطلبة) تُفحص عند إضافة أي طالب.\n- حماية التسجيل الأول للمنظومة وحسابات الموظفين، وبطاقة النسخ الاحتياطي في لوحة المالك أصبحت خلفية مسار حقيقي يعمل.\n- كل حقول المال (الرسوم والمدفوعات والرواتب والمحفظة) انتقلت لدقة عشرية كاملة — لا فواقد تقريب في الديناار ولا القروش.\n- إشعارات لوحة المالك صارت من قاعدة البيانات وقنوات التكامل (ليبيانا/المدار/واتساب) صادقة التوصيف.",
-  "android": {
-    "url": "https://github.com/spos-systems/downloads-school-cloud-platform/releases/download/v0.1.0-alpha.6/SchoolCloud-Android-0.1.0.apk",
-    "sha256": "6718ec04e4095b17f1d61cfe1881e070e22d9eac7f93486b2eefd503912c9293",
-    "size_mb": 5.8,
-    "changelogUrl": "https://github.com/spos-systems/downloads-school-cloud-platform/releases/tag/v0.1.0-alpha.6"
-  },
-  "windows": {
-    "url": "https://github.com/spos-systems/downloads-school-cloud-platform/releases/download/v0.1.0-alpha.6/SchoolCloud-Windows-0.1.0.zip",
-    "sha256": "80f37ce29b7e5b628880497a23f63f61c30fe0a866d144769f5b973853300696",
-    "size_mb": 330.9,
-    "changelogUrl": "https://github.com/spos-systems/downloads-school-cloud-platform/releases/tag/v0.1.0-alpha.6"
-  },
-  "appimage": {
-    "url": "https://github.com/spos-systems/downloads-school-cloud-platform/releases/download/v0.1.0-alpha.6/SchoolCloud-0.1.0.AppImage",
-    "sha256": "d22b563b97176e2c1b5a01da0f49593da4112404f0bbf87539292cbeb2628b32",
-    "size_mb": 226.7,
-    "changelogUrl": "https://github.com/spos-systems/downloads-school-cloud-platform/releases/tag/v0.1.0-alpha.6"
+  "changelog": "v0.1.0 — أول إصدار رسمي للمنظومة السحابية.\n\nالمثبّت الرسمي WPF ملف واحد جميل: حمّلوا Setup.exe وشغّلوه — ينزّل أحدث إصدار ويثبّته بنفسه بواجهته العربية المتحركة، ومعرّج لينكس خفيف بسطر واحد ونسخة كاملة دون اتصال لويندوز ولينكس. بياناتكم على السحابة: الدخول يعمل من أي جهاز فوراً، والتحديثات تلقائية فوق أي إصدار بلا فقدان بيانات.",
+  "launcher": {
+    "version": "0.1.0",
+    "changelog": "v0.1.0 — أول إصدار رسمي للمنظومة السحابية.\n\nالمثبّت الرسمي WPF ملف واحد جميل: حمّلوا Setup.exe وشغّلوه — ينزّل أحدث إصدار ويثبّته بنفسه بواجهته العربية المتحركة، ومعرّج لينكس خفيف بسطر واحد ونسخة كاملة دون اتصال لويندوز ولينكس. بياناتكم على السحابة: الدخول يعمل من أي جهاز فوراً، والتحديثات تلقائية فوق أي إصدار بلا فقدان بيانات.",
+    "url": "https://github.com/spos-systems/downloads-school-cloud-platform/releases/download/v0.1.0/SchoolCloud-Setup.exe",
+    "sha256": "90ed45ed47e4649565dfb4139586ec3147857b9a8de4da43ae773253e7ad3f3b",
+    "size_mb": 68.6
   },
   "full": {
-    "url": "https://github.com/spos-systems/downloads-school-cloud-platform/releases/download/v0.1.0-alpha.6/SchoolCloud-Windows-0.1.0.zip",
-    "sha256": "80f37ce29b7e5b628880497a23f63f61c30fe0a866d144769f5b973853300696",
-    "size_mb": 330.9,
-    "changelogUrl": "https://github.com/spos-systems/downloads-school-cloud-platform/releases/tag/v0.1.0-alpha.6"
+    "url": "https://github.com/spos-systems/downloads-school-cloud-platform/releases/download/v0.1.0/SchoolCloud-Windows-x64-v0.1.0.zip",
+    "sha256": "c0d494d2124d2815831dc4d9881e325390ba00ffcd0bd1206d5b0bc9265bc8a2",
+    "size_mb": 206.8,
+    "changelogUrl": "https://github.com/spos-systems/downloads-school-cloud-platform/releases/tag/v0.1.0"
   },
-  "dependencies": {},
+  "windows": {
+    "url": "https://github.com/spos-systems/downloads-school-cloud-platform/releases/download/v0.1.0/SchoolCloud-Windows-x64-v0.1.0.zip",
+    "sha256": "c0d494d2124d2815831dc4d9881e325390ba00ffcd0bd1206d5b0bc9265bc8a2",
+    "size_mb": 206.8,
+    "changelogUrl": "https://github.com/spos-systems/downloads-school-cloud-platform/releases/tag/v0.1.0"
+  },
+  "linux": {
+    "url": "https://github.com/spos-systems/downloads-school-cloud-platform/releases/download/v0.1.0/SchoolCloud-Linux-x64-v0.1.0.zip",
+    "sha256": "89c80dd0b5e668968e448a31ed2bddfa2d65431cd9a8aa10d3643b9c0714ebbc",
+    "size_mb": 121.7,
+    "changelogUrl": "https://github.com/spos-systems/downloads-school-cloud-platform/releases/tag/v0.1.0"
+  },
+  "appimage": {
+    "url": "https://github.com/spos-systems/downloads-school-cloud-platform/releases/download/v0.1.0/SchoolCloud-Linux-x64-v0.1.0.AppImage",
+    "sha256": "1c8a41b57de3df8cd98cd8802e37f75caa9d863018fd5e7d2dd0cfe0ccec418b",
+    "size_mb": 95.5,
+    "changelogUrl": "https://github.com/spos-systems/downloads-school-cloud-platform/releases/tag/v0.1.0"
+  },
   "deb": {
-    "url": "https://github.com/spos-systems/downloads-school-cloud-platform/releases/download/v0.1.0-alpha.6/SchoolCloud-0.1.0.deb",
-    "sha256": "948e832514b2c4e3c28466413b0cd4141df5ac51d5fac23fbc18f354456e2db1",
-    "size_mb": 220.0,
-    "changelogUrl": "https://github.com/spos-systems/downloads-school-cloud-platform/releases/tag/v0.1.0-alpha.6"
-  }
+    "url": "https://github.com/spos-systems/downloads-school-cloud-platform/releases/download/v0.1.0/SchoolCloud-Linux-x64-v0.1.0.deb",
+    "sha256": "56a6ff52d1ee51062a70f1b5358283aefaadfe7537cdd7e259e791f318a2591c",
+    "size_mb": 96.9,
+    "changelogUrl": "https://github.com/spos-systems/downloads-school-cloud-platform/releases/tag/v0.1.0"
+  },
+  "installer": {
+    "version": "0.1.0",
+    "url": "https://github.com/spos-systems/downloads-school-cloud-platform/releases/download/v0.1.0/SchoolCloud-Setup.exe",
+    "sha256": "90ed45ed47e4649565dfb4139586ec3147857b9a8de4da43ae773253e7ad3f3b",
+    "size_mb": 68.6
+  },
+  "patch": null,
+  "dependencies": {}
 }

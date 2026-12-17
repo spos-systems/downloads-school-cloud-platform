@@ -25,7 +25,7 @@ fallback_deb_url() {
   local latest_api="https://api.github.com/repos/spos-systems/downloads-school-cloud-platform/releases/latest"
   local json
   json=$(read_url "$latest_api" 2>/dev/null) || return 1
-  printf '%s' "$json" | grep -o '"browser_download_url": *"[^"]*SchoolCloud-[0-9.]*\.deb"' \
+  printf '%s' "$json" | grep -o '"browser_download_url": *"[^"]*SchoolCloud-Linux-x64-v[0-9.]*\.deb"' \
     | head -1 | sed 's/.*"\(https[^"]*\)"/\1/'
 }
 
