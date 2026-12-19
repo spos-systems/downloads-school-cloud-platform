@@ -1,1 +1,3 @@
-0cee77a811315efe364bb5c538f2605a63cced8282e48af1c1360ca8416c42de  SchoolCloud-Linux-x64-v0.1.0.zip
+5f93fb84d021aed878c60e1afb7e19b6c2d8366d2a58e46f38d2b23bacd46566  SchoolCloud-Linux-x64-v0.3.0.deb
+d4b28bf83944958bf9560671aa8f9968ceca7266f31ce8400dbdb6aa7d14c9b9  SchoolCloud-Linux-x64-v0.3.0.zip
+074b2c6235ddb604a14b657f508bdda1fe16321b3e7464b3e5b70707dee628b1  SchoolCloud-Linux-x64-v0.3.0.AppImage

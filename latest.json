@@ -1,51 +1,62 @@
 {
-  "latest_version": "0.2.0",
+  "latest_version": "0.3.0",
   "min_supported_version": "0.1.0",
-  "changelog": "هوية المنظومة السحابية صارت مستقلة تماماً: أيقونة خضراء تعليمية (كتاب مفتوح وقبعة تخرج بشرابة ذهبية) وثيم أخضر تعليمي في كل الواجهة بدل سماوي الشركة، ولم يبق اسم الشركة ولا شعارها في أي شاشة — بقيت قناة الدعم الفني فقط (الهاتف والواتساب). كما أعيد بناء المثبّت والمشغل والمحدّث من المصدر مباشرة (لا ترقيع ثنائي) فصارا أنظف وأخف، وحُرّست مسارات الإعداد بعد التهيئة. أصلحنا عطلين مهمين في النسخة السابقة: الأول منع التطبيق من الإقلاع بعد التثبيت (نافذة خطأ عند أول تشغيل) والثاني اختصار سطح المكتب الذي لم يظهر لدى بعض المستخدمين — يُنشأ الآن دائماً ويُعاد تلقائياً إن فُقد. من كان وصلته النسخة المعطوبة: شغّلوا المثبّت الصغير واضغطوا «إعادة تثبيت» — لا شيء يتغير في بياناتكم نهائياً.",
+  "changelog": "الإصدار 0.3.0 — المنظومة السحابية صارت تطبيقاً محلياً كاملاً يعمل فعلياً: كان الإصدار السابق قشرة تشير لنطاق غير منشور فلا يظهر شيء عند فتحها في ويندوز ولا تفتح في لينكس. الآن كل شيء يعمل بلا إنترنت بعد التثبيت: خادم المنظومة وقاعدة بيانات PostgreSQL مدمجان داخل التطبيق، أول تشغيل يفتح على إنشاء المدرسة الأولى وحساب مديرها (بدل صفحة دخول بلا حسابات)، نافذة الدخول/التسجيل بمقاس ثابت لا يُحجَّم ولا يُكبَّر كمنظومة المبيعات والتكبير بعد الدخول تلقائياً، أيقونة المنظومة الخضراء في شريط المهام وقائمة التطبيقات وسطح المكتب، بلا أي حسابات تجريبية، وإصلاح عطل مكتبة تحسين الصور الذي كان يقتل الخادم.",
   "launcher": {
-    "version": "0.2.0",
-    "changelog": "إصلاح اختصار سطح المكتب: يُزرع فور اكتمال نسخ الملفات (لا يفوته فشل لاحق)، ويُعاد تلقائياً عند فقده بمجرد فتح المُطلِق أو تشغيل البرنامج — من فقد الاختصار في النسخة السابقة سيعود له بمجرد تشغيل هذا المثبّت الصغير.",
-    "url": "https://github.com/spos-systems/downloads-school-cloud-platform/releases/download/v0.2.0/SchoolCloud-Setup.exe",
+    "version": "0.3.0",
+    "changelog": "المُطلِق — يقرأ القناة ديناميكياً ويزرع الاختصارات تلقائياً.",
+    "url": "https://github.com/spos-systems/downloads-school-cloud-platform/releases/download/v0.3.0/SchoolCloud-Setup.exe",
     "sha256": "c1b2990e8fabf2ef8de0f010630d61a77bb5ca3f32215ebfde84b4ba849c3b79",
     "size_mb": 0.5
   },
   "full": {
-    "url": "https://github.com/spos-systems/downloads-school-cloud-platform/releases/download/v0.2.0/SchoolCloud-Windows-x64-v0.2.0.zip",
-    "sha256": "8b931c8c3cf2b74dbe042063ded82ad4a5b7880d509f76ba342ed6aa2a24ec8a",
-    "size_mb": 211.7,
-    "changelogUrl": "https://github.com/spos-systems/downloads-school-cloud-platform/releases/tag/v0.2.0"
+    "url": "https://github.com/spos-systems/downloads-school-cloud-platform/releases/download/v0.3.0/SchoolCloud-Windows-x64-v0.3.0.zip",
+    "sha256": "57ce9ea752803958044901edabd8ebdfc9c4fd397a93123211b390438f1b3b45",
+    "size_mb": 326.7,
+    "changelogUrl": "https://github.com/spos-systems/downloads-school-cloud-platform/releases/tag/v0.3.0"
   },
   "windows": {
-    "url": "https://github.com/spos-systems/downloads-school-cloud-platform/releases/download/v0.2.0/SchoolCloud-Windows-x64-v0.2.0.zip",
-    "sha256": "8b931c8c3cf2b74dbe042063ded82ad4a5b7880d509f76ba342ed6aa2a24ec8a",
-    "size_mb": 211.7,
-    "changelogUrl": "https://github.com/spos-systems/downloads-school-cloud-platform/releases/tag/v0.2.0"
+    "url": "https://github.com/spos-systems/downloads-school-cloud-platform/releases/download/v0.3.0/SchoolCloud-Windows-x64-v0.3.0.zip",
+    "sha256": "57ce9ea752803958044901edabd8ebdfc9c4fd397a93123211b390438f1b3b45",
+    "size_mb": 326.7,
+    "changelogUrl": "https://github.com/spos-systems/downloads-school-cloud-platform/releases/tag/v0.3.0"
+  },
+  "offline_windows": {
+    "url": "https://github.com/spos-systems/downloads-school-cloud-platform/releases/download/v0.3.0/SchoolCloud-Windows-Setup-x64-v0.3.0.exe",
+    "sha256": "2b6cd1815a0a2c7e67c45034b7a8a697c0dd57714cc23342b9e3391d7ce4483c",
+    "size_mb": 327.2,
+    "changelogUrl": "https://github.com/spos-systems/downloads-school-cloud-platform/releases/tag/v0.3.0"
   },
   "linux": {
-    "url": "https://github.com/spos-systems/downloads-school-cloud-platform/releases/download/v0.2.0/SchoolCloud-Linux-x64-v0.2.0.zip",
-    "sha256": "8494573f7e2ef33c18cf0174fa6d4a14aa6f474f7caad5101b74f04b72f6cf69",
-    "size_mb": 121.5,
-    "changelogUrl": "https://github.com/spos-systems/downloads-school-cloud-platform/releases/tag/v0.2.0"
+    "url": "https://github.com/spos-systems/downloads-school-cloud-platform/releases/download/v0.3.0/SchoolCloud-Linux-x64-v0.3.0.zip",
+    "sha256": "d4b28bf83944958bf9560671aa8f9968ceca7266f31ce8400dbdb6aa7d14c9b9",
+    "size_mb": 194.0,
+    "changelogUrl": "https://github.com/spos-systems/downloads-school-cloud-platform/releases/tag/v0.3.0"
   },
   "appimage": {
-    "url": "https://github.com/spos-systems/downloads-school-cloud-platform/releases/download/v0.2.0/SchoolCloud-Linux-x64-v0.2.0.AppImage",
-    "sha256": "e238904cfd4b29aa7bd664602a210505d005e9698bae3d825a5d00d2ce87b707",
-    "size_mb": 111.8,
-    "changelogUrl": "https://github.com/spos-systems/downloads-school-cloud-platform/releases/tag/v0.2.0"
+    "url": "https://github.com/spos-systems/downloads-school-cloud-platform/releases/download/v0.3.0/SchoolCloud-Linux-x64-v0.3.0.AppImage",
+    "sha256": "074b2c6235ddb604a14b657f508bdda1fe16321b3e7464b3e5b70707dee628b1",
+    "size_mb": 175.9,
+    "changelogUrl": "https://github.com/spos-systems/downloads-school-cloud-platform/releases/tag/v0.3.0"
   },
   "deb": {
-    "url": "https://github.com/spos-systems/downloads-school-cloud-platform/releases/download/v0.2.0/SchoolCloud-Linux-x64-v0.2.0.deb",
-    "sha256": "e8985f768d5b76331f1f9b5b4395d39d0351cec7426096f9a0612c8f060fe75b",
-    "size_mb": 84.7,
-    "changelogUrl": "https://github.com/spos-systems/downloads-school-cloud-platform/releases/tag/v0.2.0"
+    "url": "https://github.com/spos-systems/downloads-school-cloud-platform/releases/download/v0.3.0/SchoolCloud-Linux-x64-v0.3.0.deb",
+    "sha256": "5f93fb84d021aed878c60e1afb7e19b6c2d8366d2a58e46f38d2b23bacd46566",
+    "size_mb": 127.2,
+    "changelogUrl": "https://github.com/spos-systems/downloads-school-cloud-platform/releases/tag/v0.3.0"
+  },
+  "linux_offline": {
+    "url": "https://github.com/spos-systems/downloads-school-cloud-platform/releases/download/v0.3.0/SchoolCloud-Setup-Offline-linux-x64-v0.3.0.run",
+    "sha256": "2ad16a0db805a0dc6d0120fa1550351e4144b034d4a65cb04ce00881180342fa",
+    "size_mb": 194.0,
+    "changelogUrl": "https://github.com/spos-systems/downloads-school-cloud-platform/releases/tag/v0.3.0"
   },
   "installer": {
-    "version": "1.0.2",
-    "url": "https://github.com/spos-systems/downloads-school-cloud-platform/releases/download/v0.1.0/SchoolCloud-Setup.exe",
-    "sha256": "8042bb9b9cceae63eb182b5948628340d3b46b62efdb250be1eae02523e70a25",
+    "url": "https://github.com/spos-systems/downloads-school-cloud-platform/releases/download/v0.3.0/SchoolCloud-Setup.exe",
+    "sha256": "c1b2990e8fabf2ef8de0f010630d61a77bb5ca3f32215ebfde84b4ba849c3b79",
     "size_mb": 0.5
   },
   "patch": null,
   "dependencies": {},
-  "cdn_sync": "cloud-v0.2.0-174555"
+  "cdn_sync": "cloud-v0.3.0-207232"
 }

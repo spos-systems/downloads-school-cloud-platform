@@ -1,8 +1,8 @@
-1c58ddbd34c3d6e0fc0957bb8f91b2e1572ca6b6473ebbbfe8412067ce003f57  SchoolCloud-Windows-Setup-x64-v0.2.0.exe
-8b931c8c3cf2b74dbe042063ded82ad4a5b7880d509f76ba342ed6aa2a24ec8a  SchoolCloud-Windows-x64-v0.2.0.zip
-e238904cfd4b29aa7bd664602a210505d005e9698bae3d825a5d00d2ce87b707  SchoolCloud-Linux-x64-v0.2.0.AppImage
-e8985f768d5b76331f1f9b5b4395d39d0351cec7426096f9a0612c8f060fe75b  SchoolCloud-Linux-x64-v0.2.0.deb
-8494573f7e2ef33c18cf0174fa6d4a14aa6f474f7caad5101b74f04b72f6cf69  SchoolCloud-Linux-x64-v0.2.0.zip
+d4b28bf83944958bf9560671aa8f9968ceca7266f31ce8400dbdb6aa7d14c9b9  SchoolCloud-Linux-x64-v0.3.0.zip
+2b6cd1815a0a2c7e67c45034b7a8a697c0dd57714cc23342b9e3391d7ce4483c  SchoolCloud-Windows-Setup-x64-v0.3.0.exe
+57ce9ea752803958044901edabd8ebdfc9c4fd397a93123211b390438f1b3b45  SchoolCloud-Windows-x64-v0.3.0.zip
+074b2c6235ddb604a14b657f508bdda1fe16321b3e7464b3e5b70707dee628b1  SchoolCloud-Linux-x64-v0.3.0.AppImage
+5f93fb84d021aed878c60e1afb7e19b6c2d8366d2a58e46f38d2b23bacd46566  SchoolCloud-Linux-x64-v0.3.0.deb
 c1b2990e8fabf2ef8de0f010630d61a77bb5ca3f32215ebfde84b4ba849c3b79  SchoolCloud-Setup.exe
-5c575d9fd0f912727df47d4adcc294da3694843e9a7bc2445a6e94978ff1851c  SchoolCloud-Setup-linux-x64.run
-3da43fb267133726a8776fe9608f05dca23c07733a2034b50fc9ad6310e03bf1  SchoolCloud-Setup-Offline-linux-x64-v0.2.0.run
+f2061fdac6ffc6d1e5ab12eb94eca563158b654289ac02a308b53b4f52738c92  SchoolCloud-Setup-linux-x64.run
+2ad16a0db805a0dc6d0120fa1550351e4144b034d4a65cb04ce00881180342fa  SchoolCloud-Setup-Offline-linux-x64-v0.3.0.run
